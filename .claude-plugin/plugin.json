@@ -1,0 +1,17 @@
+{
+  "name": "telegram-bingo",
+  "description": "Production-hardened Telegram bridge for Claude Code — interactive button decisions (ask_decision), per-group access control, poller crash forensics, and storm protection. Battle-tested on a real multi-agent fleet.",
+  "version": "1.0.0",
+  "keywords": [
+    "telegram",
+    "messaging",
+    "channel",
+    "mcp",
+    "access-control",
+    "interactive",
+    "decisions"
+  ],
+  "author": {
+    "name": "fateLiang"
+  }
+}

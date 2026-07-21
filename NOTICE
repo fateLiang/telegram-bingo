@@ -1,0 +1,10 @@
+telegram-bingo
+Copyright 2026 fateLiang
+
+This plugin is derived from the "telegram" plugin in
+anthropics/claude-plugins-official (https://github.com/anthropics/claude-plugins-official),
+licensed under the Apache License, Version 2.0.
+
+Modifications and additions (interactive decision tools, poller crash
+forensics, EPIPE self-devour guard, storm circuit breaker, per-group
+access control hot-reload) Copyright 2026 fateLiang.

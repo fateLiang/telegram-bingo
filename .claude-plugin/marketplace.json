@@ -1,0 +1,14 @@
+{
+  "name": "telegram-bingo",
+  "owner": {
+    "name": "fateLiang"
+  },
+  "plugins": [
+    {
+      "name": "telegram-bingo",
+      "description": "Production-hardened Telegram bridge for Claude Code — interactive button decisions, per-group access control, poller crash forensics, storm protection.",
+      "category": "productivity",
+      "source": "./"
+    }
+  ]
+}
